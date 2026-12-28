@@ -29,7 +29,7 @@
 - 📫 How to reach me: **porkalaiselvi241@gmail.com**
 
   
-      ⚡ Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT
+     Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT⚡ 
 
 <br clear="right"/>
 
