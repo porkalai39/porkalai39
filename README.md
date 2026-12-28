@@ -90,9 +90,12 @@
 ### :fire: My Stats :
 [![GitHub Streak](https://streak-stats.demolab.com/?user=porkalai39)](https://git.io/streak-stats)
 
-[![porkalai39's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=porkalai39&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/porkalai39/github-readme-stats#gh-dark-mode-only)
-[![porkalai39's GitHub stats-Light](https://github-readme-stats.vercel.app/api?username=porkalai39&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/porkalai39/github-readme-stats#gh-light-mode-only)
+### :fire: My Stats :
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=porkalai39&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=porkalai39&theme=github_dark" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=porkalai39&theme=github_dark" alt="Top Languages by Repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39&theme=github_dark" alt="Top Languages by Commit"/>
+</p>
 
 ### : Projects made with ❤️👇🏻
