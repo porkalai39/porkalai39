@@ -88,14 +88,12 @@
 
 
 ### :fire: My Stats :
+
 [![GitHub Streak](https://streak-stats.demolab.com/?user=porkalai39)](https://git.io/streak-stats)
 
-### :fire: My Stats :
-
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=porkalai39&theme=github_dark" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=porkalai39&theme=github_dark" alt="Top Languages by Repo"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39&theme=github_dark" alt="Top Languages by Commit"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=porkalai39" alt="Top Languages by Repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39" alt="Top Languages by Commit"/>
 </p>
 
-### : Projects made with ❤️👇🏻
+### 🖐 Projects made with ❤️👇🏻
