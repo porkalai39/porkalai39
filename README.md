@@ -23,10 +23,13 @@
 
 ## 🖥️ whoami
 
-- 🔭 Generative AI Engineer & Agentic AI Engineer & Open Source Contributor👩‍💻
-- 👯 I’m looking to collaborate with Developers👩‍💻
-- 📫 How to reach me: porkalaiselvi241@gmail.com
-- ⚡ Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT
+- 🔭 **Generative AI Engineer - Tata Consultancy Services**👩‍💻
+- 🎓 **Master of Computer Applications** — PSG College of Arts & Science, Coimbatore (2023)👩‍💻
+- 🎓 **B.Sc Information Technology** — Sri GVG Visalakshi College for Women, Udumalpet (2021)👩‍💻
+- 📫 How to reach me: **porkalaiselvi241@gmail.com**
+
+  
+      ⚡ Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT
 
 <br clear="right"/>
 
@@ -90,13 +93,23 @@
 
 
 
-## :fire: My Stats 
+## 📊 GitHub Analytics
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=porkalai39)](https://git.io/streak-stats)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=porkalai39&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true"/>
+  
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true" alt="Top Languages by Commit"/>
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=porkalai39" alt="Top Languages by Repo"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39" alt="Top Languages by Commit"/>
-</p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=porkalai39&theme=tokyo-night&hide_border=true&area=true"/>
+</div>
+<br>
+
+
+📫 **Reach me:** [porkalaiselvi241@gmail.com](mailto:porkalaiselvi241@gmail.com) · [LinkedIn](https://linkedin.com/in/porkalai39)
+
+<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6ee2f5,50:9694fa,100:8993ea&height=6&section=footer" width="100%">
+</div>
+
 
 ## 🖐 Projects made with ❤️👇🏻
