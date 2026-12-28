@@ -17,10 +17,8 @@
 
 ### :girl: About Me :
 
-<img align="right" src="https://media.giphy.com/media/cst5AXzPxRLyIwMNsV/giphy.gif" alt="Woman developer" width="260"/>
 
-
-- 🔭 AI Engineer & Open Source Contributor👩‍💻
+- 🔭 Generative AI Engineer & Agentic AI Engineer & Open Source Contributor👩‍💻
 - 👯 I’m looking to collaborate with Developers👩‍💻
 - 📫 How to reach me: porkalaiselvi241@gmail.com
 - ⚡ Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT
