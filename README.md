@@ -29,10 +29,9 @@
 - ⚡ Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT
 
 <br clear="right"/>
-<hr>
 
 
-### :hammer_and_wrench: Languages and Tools :
+## :hammer_and_wrench: Languages and Tools 
 
 **Languages & Frameworks**
 
@@ -74,25 +73,24 @@
   <img src="https://img.shields.io/badge/RAG-00695C?style=for-the-badge" alt="RAG"/>
   <img src="https://img.shields.io/badge/Agentic%20AI-C2410C?style=for-the-badge" alt="Agentic AI"/>
 </div>
-<hr>
 
 
-### 🎯 Certifications :
+
+## 🎯 Certifications 
 
 <p>
 <img src="https://images.credly.com/size/110x110/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" title="AWS Certified Cloud Practitioner" alt="AWS Certified Cloud Practitioner" width="100" height="100"/>&nbsp;<img src="https://images.credly.com/size/110x110/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" title="AWS Certified AI Practitioner" alt="AWS Certified AI Practitioner" width="100" height="100"/>&nbsp;<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" title="Microsoft Certified: Azure AI Fundamentals" alt="Microsoft Certified: Azure AI Fundamentals" width="100" height="100"/>&nbsp;<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" title="Microsoft Certified: Azure Fundamentals" alt="Microsoft Certified: Azure Fundamentals" width="100" height="100"/>&nbsp;<img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" title="Claude Certified Developer - Foundations" alt="Claude Certified Developer - Foundations" width="100" height="100"/>&nbsp;<img src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" title="Claude Certified Associate - Foundations" alt="Claude Certified Associate - Foundations" width="100" height="100"/>&nbsp;<img src="https://learn.microsoft.com/en-us/credentials/images/badges/github-agentic-ai-developer.svg" title="GitHub Certified: Agentic AI Developer" alt="GitHub Certified: Agentic AI Developer" width="100" height="100"/>&nbsp;<img src="https://images.credly.com/images/6b924fae-3cd7-4233-b012-97413c62c85d/blob" title="GitHub Copilot Certification" alt="GitHub Copilot Certification" width="100" height="100"/>&nbsp;
 </p>
 
-<hr> 
 
-### 🎯 OpenSource Contribution Badges :
+
+## 🎯 OpenSource Contribution Badges 
 
 [![An image of @porkalai39's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/porkalai39)](https://holopin.io/@porkalai39)
 
-<hr>
 
 
-### :fire: My Stats :
+## :fire: My Stats 
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=porkalai39)](https://git.io/streak-stats)
 
@@ -101,4 +99,4 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=porkalai39" alt="Top Languages by Commit"/>
 </p>
 
-### 🖐 Projects made with ❤️👇🏻
+## 🖐 Projects made with ❤️👇🏻
