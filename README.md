@@ -28,10 +28,7 @@
 - 🎓 **B.Sc Information Technology** — Sri GVG Visalakshi College for Women, Udumalpet (2021)👩‍💻
 - 📫 How to reach me: **porkalaiselvi241@gmail.com**
 
-  
-     Fun fact: EAT🍟 -> CODE 👩‍💻 -> SLEEP😴 -> REPEAT⚡ 
-
-<br clear="right"/>
+<br>
 
 
 ## :hammer_and_wrench: Languages and Tools 
