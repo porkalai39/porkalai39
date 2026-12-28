@@ -1,22 +1,27 @@
 <div align="center">
-  Hey there!!🖐🖐
- </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8993ea,50:9694fa,100:6ee2f5&height=6&section=header" width="100%">
+
+<h1>Hi, I'm Porkalai Selvi S 👋</h1>
+<h3>Generative AI Engineer · Agentic AI Engineer · Cloud</h3>
+
+<a href="https://linkedin.com/in/porkalai">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="mailto:porkalaiselvi241@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+<img src="https://komarev.com/ghpvc/?username=porkalai39&style=for-the-badge&color=6a4fea&label=PROFILE+VIEWS">
+
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8993EA&center=true&vCenter=true&width=700&lines=Generative+AI+Engineer+%26+Agentic+AI+Engineer;Python+%E2%80%A2+Django+%E2%80%A2+Flask+%E2%80%A2+FastAPI;LangChain+%E2%80%A2+LangGraph+%E2%80%A2+LlamaIndex+%E2%80%A2+RAG+%E2%80%A2+MCP;Open+Source+Contributor" alt="Typing SVG">
+</a>
+</div>
 <br>
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Woman coding" width="320"/>
-</div>
 
-<div id="badges"  align="center">
-  <a href="https://www.linkedin.com/in/porkalai" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"   alt="LinkedIn Badge"/>
-  </a>
-  
-</div>
-
-<hr>
-
-### :girl: About Me :
-
+## 🖥️ whoami
 
 - 🔭 Generative AI Engineer & Agentic AI Engineer & Open Source Contributor👩‍💻
 - 👯 I’m looking to collaborate with Developers👩‍💻
