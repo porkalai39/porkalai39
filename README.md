@@ -109,4 +109,4 @@
 </div>
 
 
-## 🖐 Projects made with ❤️👇🏻:
+## 🖐 Projects made with ❤️👇🏻
